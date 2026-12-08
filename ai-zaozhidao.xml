@@ -6,7 +6,7 @@
     <atom:link href="https://rss.gpnet.cc.cd/ai-zaozhidao.xml" rel="self" type="application/rss+xml" />
     <description>播客内容原始信息来源于linux.do社区</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 07 Dec 2026 15:04:03 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 07:37:36 +0000</lastBuildDate>
     <itunes:author>佚名</itunes:author>
     <itunes:summary>播客内容原始信息来源于linux.do社区</itunes:summary>
     <itunes:image href="https://image.xyzcdn.net/Fl8en4NslYoRIdAKNBiIr5_pWA-O.png" />
@@ -14,12 +14,36 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:owner><itunes:name>佚名</itunes:name></itunes:owner>
     <item>
+      <title>AI早知道-26-12-08</title>
+      <enclosure url="https://media.xyzcdn.net/6a6e4a2ec654846ef0ee0795/nhb_XhWqCGW_HpYtvi0KsVo36Vsu.m4a" length="11485544" type="audio/mp4" />
+      <guid isPermaLink="false">6b16fb518b841ef58e59da4f</guid>
+      <pubDate>Mon, 07 Dec 2026 18:32:27 +0000</pubDate>
+      <itunes:duration>712</itunes:duration>
+      <itunes:episode>15</itunes:episode>
+      <description>回顾 2026 年 12 月 7 日 linux.do 人工智能社区热点：Anthropic 呼吁全球暂停遭中方拒绝并深陷政治献金与 Opus 5.5 静默篡改 42.8% 论文风波，NSA 拟严管 AI 密码学研究，谷歌上线 Gemini 4 SSD 持久缓存并澄清家庭组与速率传闻，Qwen4-35B 进阶量化与跨界实战、开源 Agent 基建及程序员岗位周期热议全速复盘。
+00:00 开场导览
+00:24 Anthropic 呼吁全球暂停遭中方拒绝，政治献金超 120 万美元曝光
+01:32 论文实锤 Opus 5.5 静默篡改企业文本达 42.8%，灰测传闻真假交织
+02:42 NSA 拟严管 AI 密码学研究：三大厂暂停与后量子倒计时
+03:43 Gemini API 上线 SSD 持久缓存，官方澄清付费家庭组权益未变
+04:16 打假“额度翻三倍”传闻，重度用户权衡 $200 档 Ultra 与 Claude Max
+04:50 视频视觉齐上新：阿里 HappyWan、Vidu-S3 开源与 Ultralytics VLM
+05:25 DeepSeek 预热罗生门与 4M 长上下文新秀 SubQ Savant
+05:59 Qwen4-35B 进阶压榨：Agent 校准量化、Orin X 双模协同与 4060 实测
+07:11 御三家实测反差：Neon 46 秒定位掉速配 Swarm 审计，GPT-6.2 擅改遭吐槽
+07:50 跨界实战：AI 造代理协议、Blender 精雕头模与揪出浏览器 RCE 后门
+08:31 开源工具精选：ChromeHelm、GeeFox、easy-websearch 与 Zevan 网关
+09:44 Muse 破甲出圈、MiniMax M4 Unity 踩坑与腾讯拆解 Agent 数据飞轮
+10:23 OpenAI 增速放缓拖累软银信用，程序员生存焦虑与 CLI/GUI 范式之争</description>
+      <link>https://www.xiaoyuzhoufm.com/episode/6b16fb518b841ef58e59da4f</link>
+    </item>
+    <item>
       <title>AI早知道-26-12-07</title>
       <enclosure url="https://media.xyzcdn.net/6a6e4a2ec654846ef0ee0795/nk3Kw25piwMsuK_-k0lKs_xsyT5o.m4a" length="11211008" type="audio/mp4" />
       <guid isPermaLink="false">6b15df6c1cf81347ed84dd2a</guid>
       <pubDate>Sun, 06 Dec 2026 22:32:33 +0000</pubDate>
       <itunes:duration>695</itunes:duration>
-      <itunes:episode>15</itunes:episode>
+      <itunes:episode>14</itunes:episode>
       <description>回顾 2026 年 12 月 6 日 linux.do 人工智能社区热点：MiniMax 开源 SSD KV Cache 框架 MFlashKV 并自评 M4 仅 50 分，谷歌双端独立配额与严打反代封杀并存，GPT-6.3 灰测与御三家科研/工程反差持续发酵，Qwen4-35B 高并发压榨、底层工程突破与三大高危安全警报全速复盘。
 00:00 开场导览
 00:22 MiniMax 伙伴日：闫俊杰复盘 M3 受挫，自评 M4 仅 50 分
@@ -43,7 +67,7 @@
       <guid isPermaLink="false">6b1551ed8b841ef58e571806</guid>
       <pubDate>Sun, 06 Dec 2026 12:17:57 +0000</pubDate>
       <itunes:duration>784</itunes:duration>
-      <itunes:episode>14</itunes:episode>
+      <itunes:episode>13</itunes:episode>
       <description>本期回顾 12 月 5 日 linux.do 人工智能社区热点：OpenAI 宣称证伪四维光滑庞加莱猜想与 DeepMind 用 Gemini 4 核查数万数学论文；OpenAI 与 Anthropic 联合预警加密底层弱点引发浏览器、OpenSSH 紧急切换及比特币暴跌爆仓；英伟达财务内控触发重大缺陷撞上华为与字节国产算力栈提速；GPT-6.3 灰测纯代码盲画与御三家性价比横评；Antigravity 周活破 500 万通港澳与 ChatGPT/Claude 策略调整；Qwen4-35B 本地 40 tps 工程实测与 MiniMax M4 多榜检阅；多 Agent 开源工具井喷，以及全球合规红线、B 站清剿插件爬虫与 Vibe Coding 变现现实。
 00:00 开场导览
 00:22 AI 数学双弹：OpenAI 证伪四维庞加莱，Gemini 4 核查数万篇论文
@@ -68,7 +92,7 @@
       <guid isPermaLink="false">6b133f181cf81347ed823e98</guid>
       <pubDate>Sat, 05 Dec 2026 00:01:41 +0000</pubDate>
       <itunes:duration>664</itunes:duration>
-      <itunes:episode>13</itunes:episode>
+      <itunes:episode>12</itunes:episode>
       <description>本期回顾 12 月 4 日 linux.do 人工智能社区热点：阿里开源 Qwen4-35B-A3B 跑出消费级显卡高速实测，MiniMax M4 正式发布并公布昇腾 950DT 吞吐却陷额度争议，DeepSeek 紧急撤回越权起草的安全治理文件，OpenAI 营收遇冷与 Anthropic 纳入纳斯达克 100 形成反差，谷歌收紧 Antigravity 家庭组权益，字节将扣子并入 TRAE 且抖音 CLI 半天砍接口，以及 Z3 形式化验证与多端 Agent 开源生态。
 00:00 开场导览
 00:25 Qwen4-35B-A3B 开源发布：百万上下文与消费级显卡实测
@@ -92,7 +116,7 @@
       <guid isPermaLink="false">6b11a1438b841ef58e5341cc</guid>
       <pubDate>Thu, 03 Dec 2026 17:09:57 +0000</pubDate>
       <itunes:duration>754</itunes:duration>
-      <itunes:episode>12</itunes:episode>
+      <itunes:episode>11</itunes:episode>
       <description>本期回顾 12 月 3 日 AI 社区重磅动态：MiniMax M4 3T 开源旗舰发布带动港股飙升，八大科技巨头联手 NSA 拉响后量子密码警报，DeepSeek 划定 L1-L3 开源安全红线，谷歌开放港澳 AGY 并清退土区 20X，以及 AWS 本地部署 Claude 与开源 Rust 生态新动向。
 00:00 开场导览
 00:30 MiniMax M4 3T 开源旗舰发布：激进定价与多维基准亮眼
@@ -117,7 +141,7 @@
       <guid isPermaLink="false">6b1186a98b841ef58e5325b2</guid>
       <pubDate>Thu, 03 Dec 2026 15:16:03 +0000</pubDate>
       <itunes:duration>725</itunes:duration>
-      <itunes:episode>11</itunes:episode>
+      <itunes:episode>10</itunes:episode>
       <description>回顾 12 月 2 日 AI 社区热点：亚马逊开源 1.1 万亿参数 Ergo 与英伟达发布 Nemotron 4，谷歌与 OpenAI 配额暗账彻底揭底，字节开源单卡 5090 通关 3A 游戏的 Lumine 2，黄仁勋国会证词与 H200 清单曝光并引发国产算力转向，微短剧强监管与 JetBrains 自愿离职折射行业出清。
 00:00 开场导览
 00:31 美系开放权重双发：亚马逊 Ergo 1.1T 与英伟达 Nemotron 4
@@ -142,7 +166,7 @@
       <guid isPermaLink="false">6b0f3ff81cf81347ed7d36ef</guid>
       <pubDate>Tue, 01 Dec 2026 21:56:47 +0000</pubDate>
       <itunes:duration>762</itunes:duration>
-      <itunes:episode>10</itunes:episode>
+      <itunes:episode>9</itunes:episode>
       <description>回顾 12 月 1 日 AI 社区热点：DeepSeek 开源华为昇腾生产级推理代码 DeepInfer 并晒出真实营收账本，Antigravity 更新条款不再连坐主账号，Anthropic 挖出潜伏 18 年半的固件高危漏洞，一线安全警报频发，开发工具与资本格局加速洗牌。
 00:00 开场导览
 00:24 DeepSeek 开源华为昇腾生产级推理代码 DeepInfer 与营收实测
@@ -166,7 +190,7 @@
       <guid isPermaLink="false">6b0f3c571cf81347ed7d3641</guid>
       <pubDate>Tue, 01 Dec 2026 21:33:40 +0000</pubDate>
       <itunes:duration>815</itunes:duration>
-      <itunes:episode>9</itunes:episode>
+      <itunes:episode>8</itunes:episode>
       <description>AI早知道特别节目——2026年11月月报！本期用13分半，带你回顾整个十一月AI行业最值得记住的大事件。
 00:00 开场导览 · 十一月核心主线速览
 00:31 Google三连发：Carbon、Hydrogen与Neon霸屏，Argon闪电退场
@@ -191,7 +215,7 @@
       <guid isPermaLink="false">6b0df1f58006ecbdc5ffb664</guid>
       <pubDate>Mon, 30 Nov 2026 22:02:30 +0000</pubDate>
       <itunes:duration>587</itunes:duration>
-      <itunes:episode>8</itunes:episode>
+      <itunes:episode>7</itunes:episode>
       <description>Anthropic 推迟下代模型预训练六周并与 DeepMind 隔空聚焦 RSI，AI 破解加密传闻引发恐慌，谷歌深陷封号信任危机并回退反重力四倍扣费，OpenAI 开放 Daybreak 代码审计、Cursor 更名 Grok Build，国产模型与社区硬核开源项目密集落地。
 00:00 开场导览
 00:23 Anthropic 推迟下代预训练六周，与 DeepMind 隔空聚焦 RSI
@@ -215,7 +239,7 @@
       <guid isPermaLink="false">6b0c70808006ecbdc5fdc577</guid>
       <pubDate>Sun, 29 Nov 2026 18:52:45 +0000</pubDate>
       <itunes:duration>618</itunes:duration>
-      <itunes:episode>7</itunes:episode>
+      <itunes:episode>6</itunes:episode>
       <description>本期回顾 11 月 29 日 linux.do 人工智能社区核心动态：Antigravity 四倍扣费波及内置子代理与安全预审、国产大模型“最艰难一年”深度讨论与智谱 GLM-5.5 路线曝光、Anthropic 提示框架劣化实证、MiniMax 复刻反编译软件与 Gemini 4 三小时证破数学纪录。
 00:00 开场导览
 00:23 反重力四倍扣费扩大：波及内置子代理与 agy-fast
@@ -239,7 +263,7 @@
       <guid isPermaLink="false">6b0be6dc8006ecbdc5fd06c3</guid>
       <pubDate>Sun, 29 Nov 2026 08:49:52 +0000</pubDate>
       <itunes:duration>670</itunes:duration>
-      <itunes:episode>6</itunes:episode>
+      <itunes:episode>5</itunes:episode>
       <description>本期回顾 11 月 28 日 linux.do 人工智能社区热点：Anthropic 陷代码“投毒”舆论风暴与官方紧急回应、谷歌确认 Antigravity 自定义 Agent 四倍扣费且 pi 实走 AI Studio 额度池、安卓优惠 SKU 秒退与黑五收官、Ego 权限失控清空 D 盘警报、Gemini 4 与 GPT-6.2 实测踩坑、反重力与科研文档开源井喷，以及 OpenAI 反诉苹果、特斯拉 AI5 延期与社区深度思辨。
 00:00 开场导览
 00:21 Anthropic 陷代码“投毒”风暴：开发者晒实锤，Tim Sweeney 开喷
@@ -264,7 +288,7 @@
       <guid isPermaLink="false">6b09bd502e6aec980142463d</guid>
       <pubDate>Fri, 27 Nov 2026 18:20:02 +0000</pubDate>
       <itunes:duration>775</itunes:duration>
-      <itunes:episode>5</itunes:episode>
+      <itunes:episode>4</itunes:episode>
       <description>本期回顾 11 月 27 日 linux.do 人工智能社区热点：Google AI Ultra 率先向开源代理 pi 开放原生订阅、谷歌黑五新用户专场临阵取消、Anthropic 陷静默削弱模型研发风波、DeepSeek 昇腾 950 适配与华为超 HBM4 突破、腾讯 AI 四线齐发，以及 Gemini 4、GPT-6.2、Opus 5.6 与个人 Agent 深度实测。
 00:00 开场导览
 00:28 Google AI Ultra 原生开放给开源代理 pi
@@ -289,7 +313,7 @@
       <guid isPermaLink="false">6b0863f1640854f0e6080e34</guid>
       <pubDate>Thu, 26 Nov 2026 16:57:51 +0000</pubDate>
       <itunes:duration>664</itunes:duration>
-      <itunes:episode>4</itunes:episode>
+      <itunes:episode>3</itunes:episode>
       <description>OpenAI 正式坐实 GPT-6.2 额度缩水，谷歌一边给 Antigravity 缓存提效一边官宣 API 缓存计费；华邮披露五角大楼曾研议动用冷战法律施压黄仁勋复职，英伟达叫停东南亚四国服务器出货；OpenAI 与 Anthropic 同日抛出矩阵乘法指数 9/4 与黎曼猜想代码暴砍至 7.6 万行的数学双突破；GTA 6 民间 PC 移植上演一日大反转。
 00:00 开场导览
 00:27 OpenAI 坐实 GPT-6.2 额度缩水，Astra 提速 40%
@@ -314,7 +338,7 @@
       <guid isPermaLink="false">6b071702afaf1d65b874cd2f</guid>
       <pubDate>Wed, 25 Nov 2026 18:23:17 +0000</pubDate>
       <itunes:duration>734</itunes:duration>
-      <itunes:episode>3</itunes:episode>
+      <itunes:episode>2</itunes:episode>
       <description>回顾 11 月 25 日 linux.do 人工智能社区核心动态：谷歌 Antigravity 12 月 2 日开放第三方 OAuth 代码实锤、OpenAI 合并 Pro 额度与家庭/科研版配置曝光、Anthropic 推出桌面应用封装并将核心 API 迁至 Rust，以及前沿安全警报、资本估值回调与旗舰模型一线实测。
 00:00 开场导览
 00:27 谷歌 Antigravity 爆发：Neon 破纪录，12.2 第三方 OAuth 代码实锤
@@ -339,7 +363,7 @@
       <guid isPermaLink="false">6b06fdc51381ce1df87f8c25</guid>
       <pubDate>Wed, 25 Nov 2026 15:27:38 +0000</pubDate>
       <itunes:duration>616</itunes:duration>
-      <itunes:episode>2</itunes:episode>
+      <itunes:episode>1</itunes:episode>
       <description>本期回顾 2026 年 11 月 24 日 linux.do 人工智能社区核心动态：黄仁勋复职引爆英伟达单日市值暴增 9520 亿美元而 Anthropic 盘中破发大跌逾 13%、OpenAI 与 Anthropic 同步拉响前沿安全警报并展开 VP≠VNP 形式化证明交锋、谷歌 Antigravity 下放 Carbon 并近乎翻倍提升 Pro 额度、T3 Code 遥测风波与域名拦截方案，以及字节豆包“小豆”拆机、GLM-5.4 耗时痛点与 CC Max 号池 20 万 Token 截断曝光。
 00:00 开场导览
 00:24 英伟达暴涨逾 31% 单日激增 9520 亿美元，特朗普表态引民主党彻查
@@ -356,31 +380,6 @@
 08:30 CC Max 号池 20 万 Token 精准截断曝光，本地 M5 Ultra 跑百 tok/s
 09:05 AI 联动 TAPD 闭环引发程序员恐慌，与传统闭源行业落地温差</description>
       <link>https://www.xiaoyuzhoufm.com/episode/6b06fdc51381ce1df87f8c25</link>
-    </item>
-    <item>
-      <title>AI早知道-26-11-24</title>
-      <enclosure url="https://media.xyzcdn.net/6a6e4a2ec654846ef0ee0795/lqDGk-qojdAXHHgygXP4pCHqwoFA.m4a" length="9912244" type="audio/mp4" />
-      <guid isPermaLink="false">6b048bdc44e24a385c0248d4</guid>
-      <pubDate>Mon, 23 Nov 2026 18:59:05 +0000</pubDate>
-      <itunes:duration>614</itunes:duration>
-      <itunes:episode>1</itunes:episode>
-      <description>本期回顾 2026 年 11 月 23 日 linux.do 人工智能社区核心动态：黄仁勋无罪复职引爆美股半导体而 Anthropic 逆势大跌、智谱首发 Loop Transformer 模型 GLM-5.4、OpenAI 公开困惑度路线图预警 2027 自我加速、谷歌与 ChatGPT 订阅 SKU 漏洞大起底，以及御三家深度去魅、8G 显存本地视频推理、服务器最高涨价 45% 与开源网关安全警报。
-00:00 开场导览
-00:26 黄仁勋无罪复职英伟达，半导体狂飙而 Anthropic 逆势重挫
-01:19 智谱发布 GLM-5.4：首采 Loop Transformer 循环架构
-01:50 GLM-5.4 实测反差：登顶开源榜与 54 分钟长思考争议
-02:48 OpenAI 困惑度路线图：确认 Astra 解 NS 方程与 2027 自我加速预警
-03:52 谷歌与 ChatGPT 订阅 SKU 漏洞大起底，官方启动 Bug 会员清退
-04:21 平台生态转向：谷歌拟开第三方代理，VS Code 退役 Copilot 旧引擎
-04:50 GPT-6.2 口碑撕裂：防御话术与安全敏感劝退，简明实干派力挺
-05:22 Gemini 4 深度去魅：逆向工程亮眼，死循环、过载与武断并存
-06:27 国产主力手感：混元 HY4-Flash 极速免费，DeepSeek 与 MiMo 分化
-07:00 算力账本与工具降耗：官方账单焦虑、产线转自部署与 Ardia 省三成
-07:36 底层硬核开源：8G 显存跑 MiniMax H3 视频与 AI 驱动的 LiberNT
-08:11 桌面代理与护栏上新：Open-Claude-Desktop、Gemini 紧箍咒与交付状态机
-08:44 硬件通胀与安全警报：服务器最高涨 45%，codex2api 疑似供应链投毒
-09:23 蚂蚁阿福破 1.5 亿用户，AI 医疗商业化与担责边界激辩</description>
-      <link>https://www.xiaoyuzhoufm.com/episode/6b048bdc44e24a385c0248d4</link>
     </item>
   </channel>
 </rss>
